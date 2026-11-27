@@ -1,0 +1,32 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "top.rootu.perfecttv",
+      "title": "Perfect TV",
+      "iconUri": "https://perfect-tv.github.io/largeIcon.png",
+      "manifest": {
+        "id": "top.rootu.perfecttv",
+        "version": "1.3.2",
+        "type": "web",
+        "title": "Perfect TV",
+        "appDescription": "Perfect TV IPTV player (M3U, Xtream Codes, Stalker/MAG, XMLTV EPG, Archive)",
+        "iconUri": "https://perfect-tv.github.io/largeIcon.png",
+        "sourceUrl": "https://github.com/perfect-tv/perfect-tv-smart",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/perfect-tv/perfect-tv-smart/releases/download/v1.3.2/top.rootu.perfecttv_1.3.2_all.ipk",
+        "ipkHash": {
+          "sha256": "a24a4f4c1311720a5d897acded31c61b415c98eb13ffcebb2b4cf5e0317fb398"
+        },
+        "ipkSize": 380334
+      },
+      "shortDescription": "IPTV player",
+      "fullDescriptionUrl": "https://perfect-tv.github.io/about/"
+    }
+  ]
+}
